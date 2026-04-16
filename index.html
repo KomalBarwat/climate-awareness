@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Ensures the site is responsive on all screen sizes -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EarthPulse — Climate Change Awareness</title>
+
+  <!-- Google Fonts: Playfair Display (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Our external stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       Fixed at the top; collapses gracefully on mobile.
+  ============================================================ -->
+  <nav class="navbar">
+    <a href="#home" class="nav-logo">
+      <i class="fa-solid fa-leaf"></i> EarthPulse
+    </a>
+    <!-- Hamburger checkbox hack for mobile menu (pure CSS) -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-check" />
+    <label for="nav-toggle" class="nav-hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#effects">Effects</a></li>
+      <li><a href="#facts">Facts</a></li>
+      <li><a href="#solutions">Solutions</a></li>
+      <li><a href="#cta" class="nav-cta">Act Now</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- ============================================================
+       SECTION 1 — HERO / HOME
+       Full-viewport landing section with gradient overlay + intro.
+  ============================================================ -->
+  <section class="hero" id="home">
+    <!-- Decorative animated background circles -->
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+
+    <div class="hero-content">
+      <!-- Eyebrow label -->
+      <span class="hero-eyebrow">
+        <i class="fa-solid fa-earth-americas"></i> Environmental Science Project
+      </span>
+
+      <!-- Main headline -->
+      <h1 class="hero-title">
+        Our Planet<br />
+        <em>Is Speaking.</em><br />
+        Are We Listening?
+      </h1>
+
+      <!-- Tagline -->
+      <p class="hero-tagline">
+        Climate change is the defining crisis of our generation —
+        understand it, face it, and together we can reverse it.
+      </p>
+
+      <!-- CTA buttons -->
+      <div class="hero-buttons">
+        <a href="#about" class="btn btn-primary">Discover the Crisis</a>
+        <a href="#solutions" class="btn btn-ghost">Find Solutions</a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 2 — ABOUT CLIMATE CHANGE
+       What it is + three core causes.
+  ============================================================ -->
+  <section class="section about" id="about">
+    <div class="container">
+
+      <!-- Section header -->
+      <div class="section-header">
+        <span class="section-tag">The Basics</span>
+        <h2 class="section-title">What Is Climate Change?</h2>
+        <p class="section-subtitle">
+          In simple words — it's the long-term shift in global temperatures and weather
+          patterns, mostly driven by human activities since the Industrial Revolution.
+        </p>
+      </div>
+
+      <!-- Definition card -->
+      <div class="about-definition">
+        <div class="definition-icon"><i class="fa-solid fa-globe"></i></div>
+        <p>
+          The Earth has a natural <strong>"greenhouse effect"</strong> — certain gases trap
+          heat from the sun to keep our planet warm enough for life. But since the 1800s,
+          humans have been releasing massive amounts of these gases by burning fossil fuels,
+          cutting down forests, and farming intensively. This has turbocharged the greenhouse
+          effect, warming our planet at an unprecedented rate and destabilising the climate
+          systems all life depends on.
+        </p>
+      </div>
+
+      <!-- Three causes cards -->
+      <h3 class="subsection-title">The Main Causes</h3>
+      <div class="causes-grid">
+
+        <div class="cause-card">
+          <div class="cause-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+          <h4>Greenhouse Gases</h4>
+          <p>
+            Carbon dioxide (CO₂), methane (CH₄), and nitrous oxide are released when we
+            burn coal, oil, and gas for energy, transport, and industry. These gases
+            blanket the Earth and trap heat.
+          </p>
+        </div>
+
+        <div class="cause-card">
+          <div class="cause-icon"><i class="fa-solid fa-tree"></i></div>
+          <h4>Deforestation</h4>
+          <p>
+            Forests are the Earth's lungs — they absorb CO₂. When trees are cut for
+            farmland or timber, stored carbon is released and the planet's ability
+            to absorb emissions shrinks.
+          </p>
+        </div>
+
+        <div class="cause-card">
+          <div class="cause-icon"><i class="fa-solid fa-industry"></i></div>
+          <h4>Industrial Pollution</h4>
+          <p>
+            Factories, vehicles, and agriculture all emit greenhouse gases and pollutants.
+            Agricultural practices like rice paddies and livestock farming are major
+            sources of methane.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 3 — EFFECTS
+       Visual impact cards showing consequences of climate change.
+  ============================================================ -->
+  <section class="section effects" id="effects">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">The Consequences</span>
+        <h2 class="section-title">How Climate Change<br />Affects Our World</h2>
+        <p class="section-subtitle">
+          From melting ice caps to displaced communities, the effects are already here —
+          and they are only intensifying.
+        </p>
+      </div>
+
+      <div class="effects-grid">
+
+        <!-- Effect 1 -->
+        <div class="effect-card effect-warm">
+          <div class="effect-number">01</div>
+          <div class="effect-icon"><i class="fa-solid fa-temperature-high"></i></div>
+          <h4>Global Warming</h4>
+          <p>
+            Earth's average temperature has risen by about <strong>1.1 °C</strong> since
+            pre-industrial times. Even small rises cause disproportionate damage to
+            ecosystems, agriculture, and human health.
+          </p>
+        </div>
+
+        <!-- Effect 2 -->
+        <div class="effect-card effect-ocean">
+          <div class="effect-number">02</div>
+          <div class="effect-icon"><i class="fa-solid fa-water"></i></div>
+          <h4>Rising Sea Levels</h4>
+          <p>
+            Melting glaciers and polar ice sheets are causing seas to rise by
+            <strong>3.7 mm per year</strong>. Coastal cities like Mumbai, Miami, and
+            Dhaka face flooding threats that could displace millions.
+          </p>
+        </div>
+
+        <!-- Effect 3 -->
+        <div class="effect-card effect-storm">
+          <div class="effect-number">03</div>
+          <div class="effect-icon"><i class="fa-solid fa-cloud-bolt"></i></div>
+          <h4>Extreme Weather</h4>
+          <p>
+            Heatwaves, cyclones, droughts, and floods are becoming more frequent and
+            intense. India has seen a sharp rise in extreme heat days, devastating
+            crops and threatening lives.
+          </p>
+        </div>
+
+        <!-- Effect 4 -->
+        <div class="effect-card effect-human">
+          <div class="effect-number">04</div>
+          <div class="effect-icon"><i class="fa-solid fa-person-shelter"></i></div>
+          <h4>Impact on Humans</h4>
+          <p>
+            Food insecurity, water scarcity, respiratory diseases from pollution,
+            and climate migration affect millions. Poorer communities and developing
+            nations bear the heaviest burden despite contributing least to emissions.
+          </p>
+        </div>
+
+        <!-- Effect 5 -->
+        <div class="effect-card effect-wildlife">
+          <div class="effect-number">05</div>
+          <div class="effect-icon"><i class="fa-solid fa-paw"></i></div>
+          <h4>Wildlife & Biodiversity</h4>
+          <p>
+            Over <strong>1 million species</strong> face extinction due to habitat loss
+            and shifting climates. Coral reefs — home to 25% of ocean life —
+            are bleaching at alarming rates.
+          </p>
+        </div>
+
+        <!-- Effect 6 -->
+        <div class="effect-card effect-environ">
+          <div class="effect-number">06</div>
+          <div class="effect-icon"><i class="fa-solid fa-seedling"></i></div>
+          <h4>Environmental Degradation</h4>
+          <p>
+            Soil erosion, desertification, forest fires, and ocean acidification
+            are degrading the natural systems that sustain all life on Earth,
+            creating a cascade of irreversible damage.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 4 — CLIMATE FACTS
+       8 data-driven fact cards in a bento-grid style layout.
+  ============================================================ -->
+  <section class="section facts" id="facts">
+    <div class="container">
+
+      <div class="section-header light">
+        <span class="section-tag">By The Numbers</span>
+        <h2 class="section-title">Climate Facts You<br />Need To Know</h2>
+        <p class="section-subtitle">
+          Hard data that cuts through the noise. Share these facts with everyone you know.
+        </p>
+      </div>
+
+      <div class="facts-grid">
+
+        <div class="fact-card fact-large">
+          <div class="fact-stat">1.5 °C</div>
+          <p>The critical warming threshold set by the Paris Agreement. Beyond this, scientists warn of irreversible tipping points including runaway ice melt and ecosystem collapse.</p>
+          <span class="fact-source">Source: IPCC AR6, 2023</span>
+        </div>
+
+        <div class="fact-card">
+          <div class="fact-stat">420 ppm</div>
+          <p>CO₂ levels in our atmosphere — the highest in 3 million years of Earth's history.</p>
+          <span class="fact-source">Source: NOAA, 2024</span>
+        </div>
+
+        <div class="fact-card">
+          <div class="fact-stat">80%</div>
+          <p>of global energy still comes from fossil fuels. A complete transition to renewables is urgent.</p>
+          <span class="fact-source">Source: IEA, 2023</span>
+        </div>
+
+        <div class="fact-card">
+          <div class="fact-stat">2050</div>
+          <p>The year most governments have pledged to reach Net Zero emissions. We are far off track.</p>
+          <span class="fact-source">Source: UNEP, 2023</span>
+        </div>
+
+        <div class="fact-card fact-wide">
+          <div class="fact-stat">15 Billion</div>
+          <p>Trees are cut down every year. We plant far fewer than we destroy, losing a key carbon sink at a devastating rate.</p>
+          <span class="fact-source">Source: Nature Journal, 2022</span>
+        </div>
+
+        <div class="fact-card">
+          <div class="fact-stat">3.3–3.6 B</div>
+          <p>people are highly vulnerable to climate change impacts right now, living in hotspot regions worldwide.</p>
+          <span class="fact-source">Source: IPCC, 2022</span>
+        </div>
+
+        <div class="fact-card">
+          <div class="fact-stat">0.8 m</div>
+          <p>Projected sea level rise by 2100 under high-emission scenarios, threatening 1 billion coastal inhabitants.</p>
+          <span class="fact-source">Source: NASA, 2023</span>
+        </div>
+
+        <div class="fact-card fact-accent">
+          <div class="fact-icon"><i class="fa-solid fa-bolt"></i></div>
+          <div class="fact-stat">90%</div>
+          <p>of new electricity capacity added in 2023 globally came from renewable sources — a reason for hope!</p>
+          <span class="fact-source">Source: IRENA, 2024</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 5 — SOLUTIONS
+       Individual, governmental, and sustainable practice actions.
+  ============================================================ -->
+  <section class="section solutions" id="solutions">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">Taking Action</span>
+        <h2 class="section-title">What We Can Do</h2>
+        <p class="section-subtitle">
+          The crisis is real — but so is our power to act. Every choice matters.
+          Here's how change happens at every level.
+        </p>
+      </div>
+
+      <div class="solutions-columns">
+
+        <!-- Column 1: Individual -->
+        <div class="solutions-col">
+          <div class="solutions-col-header">
+            <div class="col-icon"><i class="fa-solid fa-user"></i></div>
+            <h3>As Individuals</h3>
+          </div>
+          <ul class="solution-list">
+            <li><i class="fa-solid fa-check"></i> Switch to renewable energy at home (solar panels, green electricity tariffs)</li>
+            <li><i class="fa-solid fa-check"></i> Reduce, reuse, recycle — and refuse single-use plastics</li>
+            <li><i class="fa-solid fa-check"></i> Eat less meat and more plant-based foods — diet is a major emissions lever</li>
+            <li><i class="fa-solid fa-check"></i> Use public transport, cycle, or walk instead of driving solo</li>
+            <li><i class="fa-solid fa-check"></i> Plant trees and support local green spaces</li>
+            <li><i class="fa-solid fa-check"></i> Educate yourself and others — spread verified climate facts</li>
+          </ul>
+        </div>
+
+        <!-- Column 2: Government -->
+        <div class="solutions-col">
+          <div class="solutions-col-header">
+            <div class="col-icon"><i class="fa-solid fa-landmark"></i></div>
+            <h3>Government & Policy</h3>
+          </div>
+          <ul class="solution-list">
+            <li><i class="fa-solid fa-check"></i> Transition electricity grids to 100% renewable energy by 2050</li>
+            <li><i class="fa-solid fa-check"></i> Implement carbon pricing and phase out fossil fuel subsidies</li>
+            <li><i class="fa-solid fa-check"></i> Invest in public transit, cycling infrastructure, and EVs</li>
+            <li><i class="fa-solid fa-check"></i> Enforce strong deforestation laws and restore degraded forests</li>
+            <li><i class="fa-solid fa-check"></i> Fund climate research and international climate finance for developing nations</li>
+            <li><i class="fa-solid fa-check"></i> Mandate clean energy standards for industry and buildings</li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Sustainable Practices -->
+        <div class="solutions-col">
+          <div class="solutions-col-header">
+            <div class="col-icon"><i class="fa-solid fa-recycle"></i></div>
+            <h3>Sustainable Living</h3>
+          </div>
+          <ul class="solution-list">
+            <li><i class="fa-solid fa-check"></i> Practice composting to divert waste from landfills</li>
+            <li><i class="fa-solid fa-check"></i> Choose energy-efficient appliances (BEE 5-star ratings in India)</li>
+            <li><i class="fa-solid fa-check"></i> Grow your own vegetables — even a small balcony garden helps</li>
+            <li><i class="fa-solid fa-check"></i> Support businesses with genuine sustainability commitments</li>
+            <li><i class="fa-solid fa-check"></i> Use rainwater harvesting and reduce water waste at home</li>
+            <li><i class="fa-solid fa-check"></i> Offset your carbon footprint through verified climate projects</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 6 — CALL TO ACTION (OUTREACH)
+       Emotional, motivating section to drive engagement.
+  ============================================================ -->
+  <section class="section cta" id="cta">
+    <!-- Decorative background shapes -->
+    <div class="cta-bg-shape shape-1"></div>
+    <div class="cta-bg-shape shape-2"></div>
+
+    <div class="container cta-inner">
+
+      <div class="cta-badge"><i class="fa-solid fa-hand-fist"></i> Join The Movement</div>
+
+      <h2 class="cta-title">
+        The Earth Doesn't Need<br />
+        Saving — <em>We Do.</em>
+      </h2>
+
+      <p class="cta-text">
+        Every degree of warming matters. Every tree planted counts. Every voice raised
+        makes a difference. Climate change is not a future problem — it is happening
+        right now, in our cities, our fields, our oceans. The window to act is still open.
+        But only if we move — together, decisively, and now.
+      </p>
+
+      <!-- Slogan cards -->
+      <div class="slogan-grid">
+        <div class="slogan-card">
+          <i class="fa-solid fa-leaf"></i>
+          <span>Save Earth</span>
+        </div>
+        <div class="slogan-card slogan-highlight">
+          <i class="fa-solid fa-bolt"></i>
+          <span>Act Now</span>
+        </div>
+        <div class="slogan-card">
+          <i class="fa-solid fa-droplet"></i>
+          <span>Think Green</span>
+        </div>
+        <div class="slogan-card">
+          <i class="fa-solid fa-sun"></i>
+          <span>Go Renewable</span>
+        </div>
+        <div class="slogan-card slogan-highlight">
+          <i class="fa-solid fa-seedling"></i>
+          <span>Plant More Trees</span>
+        </div>
+        <div class="slogan-card">
+          <i class="fa-solid fa-people-group"></i>
+          <span>Unite for Climate</span>
+        </div>
+      </div>
+
+      <!-- Pledge text -->
+      <blockquote class="cta-pledge">
+        "We are the first generation to feel the impact of climate change —
+        and the last generation that can do something about it."
+        <cite>— Barack Obama</cite>
+      </blockquote>
+
+      <a href="#about" class="btn btn-primary btn-large">Start Learning Today</a>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       Project info, links, credits.
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <i class="fa-solid fa-leaf"></i> EarthPulse
+        </a>
+        <p>A college project dedicated to spreading climate change awareness among the general public through simple, accessible information.</p>
+      </div>
+
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#about">About Climate Change</a></li>
+          <li><a href="#effects">Effects</a></li>
+          <li><a href="#facts">Climate Facts</a></li>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#cta">Act Now</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-info">
+        <h5>Project Info</h5>
+        <ul>
+          <li><i class="fa-solid fa-book"></i> Subject: Environmental Science (EVS)</li>
+          <li><i class="fa-solid fa-tag"></i> Topic: Climate Change Awareness</li>
+          <li><i class="fa-solid fa-user-graduate"></i> Created by: <br>Komal Barwat<br>Rachana Jambhale<br>Samiksha Murkute<br>Samruddhi Patil</li>
+          <li><i class="fa-regular fa-calendar"></i> Year: 2026</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 EarthPulse — Climate Change Awareness Project. Made with 💚 for a better planet.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
